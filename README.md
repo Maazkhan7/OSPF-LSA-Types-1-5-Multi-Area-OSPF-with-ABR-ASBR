@@ -24,6 +24,8 @@ OSPF's Link-State Advertisements (LSAs) are usually taught as an abstract list o
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    L1: 10.1.1.1/32                L1: 20.1.1.1/32                L1: 30.1.1.1/32
                                                                   (ASBR — redistributes
@@ -239,6 +241,34 @@ O IA  192.168.3.0/24 [110/66] via 1.1.1.2, Serial0/0/0       ← Type 3 (inter-a
 - Cisco Packet Tracer
 - Cisco IOS (Multi-Area OSPF, Static Route Redistribution)
 - `show ip ospf database`, `show ip ospf`, `show ip route`
+
+---
+
+## 📸 Screenshots
+
+**OSPF database**
+
+![OSPF database](images/01-ospf-database.png)
+
+**OSPF database**
+
+![OSPF database](images/02-ospf-database.png)
+
+**R1 IP route**
+
+![R1 IP route](images/03-r1-ip-route.png)
+
+**R3 OSPF process**
+
+![R3 OSPF process](images/04-r3-ospf-process.png)
+
+**R2 OSPF process**
+
+![R2 OSPF process](images/05-r2-ospf-process.png)
+
+**R1 OSPF process**
+
+![R1 OSPF process](images/06-r1-ospf-process.png)
 
 ---
 
